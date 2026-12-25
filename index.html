@@ -55,9 +55,9 @@
     var buildUrl = "Build";
     var config = {
       arguments: [],
-      dataUrl: buildUrl + "/a894112640c06ee57effc0fd3de91690.data.unityweb",
-      frameworkUrl: buildUrl + "/028adc0566730ff2e1be352ce52760ed.framework.js.unityweb",
-      codeUrl: buildUrl + "/08aad93a497118d0d44c9989e8bf9af9.wasm.unityweb",
+      dataUrl: buildUrl + "/f1d07f6ffd06bd660dced02301ca7da3.data.unityweb",
+      frameworkUrl: buildUrl + "/bc27de6031f4a7ca579870ef5a4891aa.framework.js.unityweb",
+      codeUrl: buildUrl + "/dbd8b08e3ae529a1b8a49636bbaff79d.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "My project (5)",
@@ -66,7 +66,7 @@
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, (Math.max(screen.width, screen.height) > 1100 ? 1.5 : 2)),   // 大屏（iPad）降一点分辨率，省显存
     };
     var script = document.createElement("script");
-    script.src = buildUrl + "/a19dacc5ce665063d79510cde2c118cd.loader.js";
+    script.src = buildUrl + "/9aaa6e9e7e8c2afa834e9f41d73c03dd.loader.js";
     script.onload = function () {
       createUnityInstance(canvas, config, function (p) {
         document.querySelector("#fill").style.width = (100 * p) + "%";
